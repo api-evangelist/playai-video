@@ -1,0 +1,31 @@
+aid: playai-video
+name: playai.video
+description: 'playai.video is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/playai-video/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://playai.video
+- type: Documentation
+  url: https://playai.video/llms.txt
+x-submission-notes: 'OWNER SUBMISSION. AI Voice Over Generator for Video: Script to MP4. Add an AI voiceover
+  to your video in the browser: write or transcribe the script, pick a stock voice, dub into other languages,
+  add captions, export MP4. Switch language Get Started 48 free credits after email check: a one-minute
+  voice swap · mixing'
+x-submission-probe: 2026-12-23 root 200 132227 0 -> playai.video/; invented path 404; /openapi.json 404;
+  /llms.txt 200
